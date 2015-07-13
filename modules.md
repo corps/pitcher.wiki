@@ -55,4 +55,29 @@ In this case, the AppModule will include all the providers of DatabaseModule and
 
 Because providers are considered "global" within their combined dependency graph, their names must be unique.  If any included module also defines a provider by the same name, the two will conflict and produce an error during [code generation](generation).  
 
-You can resolve this by giving descriptive, distinguishing names to your providers.
+## Overrides
+
+When constructing an object graph with pitcher, you can define a number of explicit modules that can override the default providers for that graph.
+
+```
+export class FakeDatabaseModule implements pitcher.Module {
+  providesDb = MyFakeDB;
+}
+
+pitcher.forEntry(new AppModule()).build(new FakeDatabaseModule());
+```
+
+Furthermore, override modules can be used to provide non default arguments to configure smaller details of an object graph:
+
+```typescript
+export class AppModule implements pitcher.Module {
+  includes = [DatabaseModule];
+}
+
+export class DatabaseModule implements pitcher.Module {
+  constructor(public providedUrl = "mysql://localhost:8010/mydb") {}
+  includes = [ConfigModule];
+}
+
+pitcher.forEntry(new AppModule()).build(new DatabaseModule("mysql://someremote.com/mydb"));
+```
