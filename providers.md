@@ -186,3 +186,7 @@ class AppModule {
 ```
 
 There is a convenience method `pitcher.promised` which simply performs this cast for you.
+
+## Asynchronous Collection Providers
+
+Collection Providers can also be asynchronous.  In this case, they should return a pitcher.Promise<Thing[]> rather than pitcher.Promise<Thing>[].
