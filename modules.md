@@ -79,5 +79,6 @@ export class DatabaseModule implements pitcher.Module {
   includes = [ConfigModule];
 }
 
-pitcher.forEntry(new AppModule()).build(new DatabaseModule("mysql://someremote.com/mydb"));
+pitcher.forEntry(new AppModule())
+  .build(new DatabaseModule("mysql://someremote.com/mydb"));
 ```
