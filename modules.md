@@ -23,7 +23,7 @@ Furthermore, pitcher currently does **not generate modules for inheriting classe
 
 ## Generation
 
-After writing your modules, you'll need to configure pitcher to find and rewrite them to use the `pitcher.Builds` interface.  You can find more information on the  [code generation](generation) page.
+After writing your modules, you'll need to configure pitcher to find and rewrite them to use the `pitcher.Builds` interface.  You shouldn't need to use `pitcher.Builds` directly. You can find more information on the  [code generation](codegen) page.
 
 ## Including other modules
 
