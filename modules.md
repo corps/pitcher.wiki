@@ -59,7 +59,7 @@ Because providers are considered "global" within their combined dependency graph
 
 When constructing an object graph with pitcher, you can define a number of explicit modules that can override the default providers for that graph.  This is perfect for applying test or development specific service overrides.
 
-```
+```typescript
 export class FakeDatabaseModule implements pitcher.Module {
   providesDb = MyFakeDB;
 }
