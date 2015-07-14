@@ -2,7 +2,7 @@ After you've run the [code generator](codegen) on your modules, you can use them
 
 ## Instantiating the Object Graph
 
-There are two methods for creating an object graph, `pitcher.forEntry` and `pitcher.build`.  There are actually the same thing, essentially, except that `forEntry` chains into a `.build` method that accepts the remaining arguments of `pitcher.build`.  The main reason for this is simply to give typescript better type interference on the graph being constructed.  Because of the typescript infers the types of parameters, this division of arguments is useful, although more explicit.
+There are two methods for creating an object graph, `pitcher.forEntry` and `pitcher.build`.  Under the hood, they perform the exact same work, except that `forEntry` chains into a `.build` method that accepts the remaining arguments of `pitcher.build`.  The main reason for this is simply to give typescript better type interference on the graph being constructed.  Because of the way typescript infers the types of parameters, this division of arguments across two calls is useful, although more explicit.
 
 ```
 import { AppModule } from "generated-modules/app";
