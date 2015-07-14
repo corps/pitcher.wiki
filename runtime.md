@@ -29,7 +29,7 @@ import { FakeDbModule } from "generated-modules/fake-db";
 var objectGraph = pitcher.forEntry(new AppModule()).build(new FakeDbModule());
 ```
 
-## Accessing the Object Graph
+## Accessing objects on the Object Graph
 
 pitcher will generated a typed object representing every provider your object graph has defined.  For a provider named `server`, the property name will be `serverProvider`.  
 
@@ -39,7 +39,7 @@ You can then access the underlying value by invoking `get`.
 var [server, err, _] = objectGraph.serverProvider.get();
 ``` 
 
-Note that **all providers are lazy**, and thus the singleton services will only be created once they are needed as a dependency are retrieved from the graph.
+Note that **all providers are lazy**, and thus the singleton services will only be created once they are needed as a dependency, or are retrieved from the graph.
 
 Any errors that occur while attempting to get a provider's value will be surfaced as `err`, and will not throw an exception by default.
 
