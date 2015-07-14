@@ -1,6 +1,6 @@
 Using pitcher involves the following work flow
 
-1.  writing [Modules](modules), analogous to the [amd](http://requirejs.org/docs/whyamd.html) or [commonjs](http://wiki.commonjs.org/wiki/Modules/1.1) concepts by the same name.  Modules declare the classes or functions that should be used to create your object graph's singletons.  They can also include, or override (in certain circumstances) each other to compose or mock your various environments.
+1.  writing [Modules](modules), analogous to the [amd](http://requirejs.org/docs/whyamd.html) or [commonjs](http://wiki.commonjs.org/wiki/Modules/1.1) concepts by the same name.  Modules declare the classes or functions that should be used to create your object graph's singletons.  They can also include, or override each other to compose or mock your various environments.
 
 2.  declaring [providers](providers) inside of your Modules.  Providers simply describe the "global" singletons and services that Modules can construct, using a simple naming convention.
 
