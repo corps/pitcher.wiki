@@ -53,7 +53,7 @@ In this case, the AppModule will include all the providers of DatabaseModule and
 
 ## Name conflicts
 
-Because providers are considered "global" within their combined dependency graph, their names must be unique.  If any included module also defines a provider by the same name, the two will conflict and produce an error during [code generation](generation).  
+Because providers are considered "global" within their combined dependency graph, their names must be unique.  If any included module also defines a provider by the same name, the two will conflict and produce an error during code generation.  
 
 ## Overrides
 
