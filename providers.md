@@ -26,7 +26,7 @@ The resulting method will be called, and it's return value will be "provided" to
 
 Once you've defined some providers, you'll want to use them.  There are two main ways a provider is consumed:
 
-1.  Via accessing the [object graph](runtime) directly.
+1.  Via accessing the [object graph](runtime#instantiating-the-object-graph) directly.
   
    ```typescript
    var myGraph = pitcher.build(new AppModule());
@@ -134,7 +134,7 @@ In this case, the default constructor for ConfigModule will provide a configFile
 pitcher.forEntry(new AppModule()).build(new ConfigModule("my/config/path"));
 ```
 
-The given path `my/config/path` will be provided instead.
+The given path `my/config/path` will be provided instead.  See the related documentation on [creating object graphs with overrides](https://github.com/corps/pitcher/wiki/runtime#providing-override-modules).
 
 ## Asynchronous providers
 
