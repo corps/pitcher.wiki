@@ -27,7 +27,7 @@ After writing your modules, you'll need to configure pitcher to find and rewrite
 
 ## Including other modules
 
-pitcher Modules can include other modules, combining all the [providers](pitchers) of the included modules and their transient includes as well together.   You do this by simply adding the included Module classes in the property "includes".
+pitcher Modules can include other modules, combining all the [providers](providers) of the included modules and their transient includes as well together.   You do this by simply adding the included Module classes in the property "includes".
 
 ```typescript
 export class AppModule implements pitcher.Module {
