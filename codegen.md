@@ -93,3 +93,13 @@ export interface GeneratorConfig {
     strictMode?: boolean;
 }
 ```
+
+## Running the Generator programmatically
+
+If you wish to integrate pitcher more deeply into your toolchain, you can invoke it from your code.
+
+Note that by default, the pitcher/index.d.ts does not include definitions to compile typescript against the generator.  You'll need to manually add a reference to the generator.d.ts in your tsconfig or as an ambient module include.
+
+You will also need to reference typescript.d.ts, which you can obtain in the bin directory of typescript itself.
+
+An example usage of invoking the generator can be found by studying [pitcher's own code](https://github.com/corps/pitcher/blob/master/bin/pitcher.ts).
