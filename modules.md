@@ -67,7 +67,7 @@ export class FakeDatabaseModule implements pitcher.Module {
 pitcher.forEntry(new AppModule()).build(new FakeDatabaseModule());
 ```
 
-Furthermore, override modules can be used to provide non default arguments to configure smaller details of an object graph:
+Furthermore, override modules can be used to provide non default arguments to configure smaller details of an object graph.  See the related [providers documentation](providers#providers-as-constructor-arguments).
 
 ```typescript
 export class AppModule implements pitcher.Module {
